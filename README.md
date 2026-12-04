@@ -109,6 +109,15 @@
         <td>Veiga</td>
       </tr>
       <tr>
+        <td>TA046</td>
+        <td>
+          <a href="https://github.com/AvrilMZ/Ingenieria_de_Software_1" target="_blank" rel="noopener noreferrer">
+            Ingeniería de Software 1
+          </a>
+        </td>
+        <td>Montaldo</td>
+      </tr>
+      <tr>
         <td>CB051</td>
         <td>
           <a href="https://github.com/AvrilMZ/Modelacion_Numerica" target="_blank" rel="noopener noreferrer">
@@ -116,6 +125,15 @@
           </a>
         </td>
         <td>Balzarotti</td>
+      </tr>
+      <tr>
+        <td>TA048</td>
+        <td>
+          <a href="https://github.com/AvrilMZ/Redes" target="_blank" rel="noopener noreferrer">
+            Redes
+          </a>
+        </td>
+        <td>Volpi</td>
       </tr>
     </tbody>
   </table>
